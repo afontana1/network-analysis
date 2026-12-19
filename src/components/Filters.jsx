@@ -1,0 +1,20 @@
+import React from 'react'
+import { Filter, RotateCcw, X, SlidersHorizontal } from 'lucide-react'
+import { COLORS, STATUS, signLabel, KIND_COLORS } from '../lib/constants'
+import { ChoiceList, PanelSection, IconButton } from './ui'
+export default function Filters({data,filters,setFilters,display,setDisplay,reset,close}){
+ const update=(k,v)=>setFilters(f=>({...f,[k]:v})),show=(k,v)=>setDisplay(f=>({...f,[k]:v}))
+ const layerColors=Object.fromEntries(Object.entries(data.ontology.layers).map(([k,v])=>[k,v.color]))
+ return <aside className="side-panel filter-panel" aria-label="Network controls">
+ <div className="panel-heading"><div><SlidersHorizontal size={17}/><h2>Controls</h2></div><IconButton icon={X} label="Hide controls" onClick={close}/></div>
+ <div className="panel-scroll">
+ <div className="filter-top"><label className="field-label">Research scope<select value={filters.scope} onChange={e=>update('scope',e.target.value)}><option value="all">All research milieus</option><option value="focused">Focused Christian-right scope</option></select></label></div>
+ <PanelSection title="Relationship layers" count={filters.layers.length+'/'+Object.keys(layerColors).length} defaultOpen><ChoiceList options={Object.keys(layerColors)} colorMap={layerColors} selected={filters.layers} onChange={v=>update('layers',v)}/><label className="field-label">Specific predicate<select value={filters.predicate} onChange={e=>update('predicate',e.target.value)}><option value="all">All predicates</option>{Object.entries(data.ontology.predicates).sort((a,b)=>a[1].layer.localeCompare(b[1].layer)||a[1].label.localeCompare(b[1].label)).map(([k,p])=><option key={k} value={k}>{p.layer} · {p.label} ({p.count})</option>)}</select></label></PanelSection>
+ <PanelSection title="Evidence status" defaultOpen count={filters.statuses.length+'/4'}><ChoiceList options={STATUS} selected={filters.statuses} onChange={v=>update('statuses',v)}/></PanelSection>
+ <PanelSection title="Relationship sign" count={filters.signs.length+'/3'}><ChoiceList options={[-1,0,1].map(value=>({value,label:signLabel(value)}))} selected={filters.signs} onChange={v=>update('signs',v)}/></PanelSection>
+ <PanelSection title="Entity types" count={filters.kinds.length+'/'+Object.keys(data.ontology.node_types).length}><ChoiceList options={Object.keys(data.ontology.node_types)} colorMap={KIND_COLORS} selected={filters.kinds} onChange={v=>update('kinds',v)}/></PanelSection>
+ <PanelSection title="Research milieus" count={filters.clusters.length+'/'+Object.keys(COLORS).length}><ChoiceList options={Object.keys(COLORS).sort()} colorMap={COLORS} selected={filters.clusters} onChange={v=>update('clusters',v)}/></PanelSection>
+ <PanelSection title="Display" defaultOpen><label className="field-label">Node color<select value={display.colorBy} onChange={e=>show('colorBy',e.target.value)}><option value="milieu">Curated milieu</option><option value="community">Computed community</option><option value="kind">Entity type</option></select></label><label className="field-label">Node size<select value={display.sizeBy} onChange={e=>show('sizeBy',e.target.value)}><option value="degree">Degree</option><option value="betweenness">Betweenness</option><option value="eigenvector">Eigenvector</option><option value="participation">Participation</option><option value="equal">Uniform</option></select></label><label className="field-label">Labels<select value={display.labels} onChange={e=>show('labels',e.target.value)}><option value="smart">Smart labels</option><option value="all">All labels</option><option value="none">Selected only</option></select></label><label className="check-row"><input type="checkbox" checked={filters.connectedOnly} onChange={e=>update('connectedOnly',e.target.checked)}/> Hide disconnected entities</label><label className="check-row"><input type="checkbox" checked={display.edgeLabels} onChange={e=>show('edgeLabels',e.target.checked)}/> Show edge labels</label></PanelSection>
+ </div><div className="panel-footer"><button className="secondary-button wide" onClick={reset}><RotateCcw size={15}/> Reset all filters</button></div>
+ </aside>
+}

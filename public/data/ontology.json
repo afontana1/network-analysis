@@ -1,0 +1,3979 @@
+{
+  "description": "Descriptive typed property-graph vocabulary derived from observed relationship labels. Domain/range pairs are observed signatures, not universal logical restrictions. No inference of ideological endorsement from affiliation.",
+  "node_types": {
+    "Person": {
+      "count": 353
+    },
+    "Organization": {
+      "count": 145
+    },
+    "Event": {
+      "count": 31
+    },
+    "Publication": {
+      "count": 31
+    },
+    "Concept": {
+      "count": 35
+    },
+    "Movement": {
+      "count": 8
+    }
+  },
+  "layers": {
+    "Affiliation": {
+      "definition": "Institutional, organizational, leadership or other recorded affiliation.",
+      "color": "#256b9b"
+    },
+    "Event": {
+      "definition": "Participation, organization or scheduled appearance in an event.",
+      "color": "#64748b"
+    },
+    "Collaboration": {
+      "definition": "Joint production, authorship, coalition participation or shared project.",
+      "color": "#087d69"
+    },
+    "Communication": {
+      "definition": "Media appearances, interviews, publishing or recurring communication.",
+      "color": "#8053b1"
+    },
+    "Topic": {
+      "definition": "Intellectual, thematic, doctrinal or mission-framework association; not necessarily social contact or endorsement.",
+      "color": "#a36b13"
+    },
+    "Political": {
+      "definition": "Documented electoral or political support.",
+      "color": "#b13f79"
+    },
+    "Conflict": {
+      "definition": "Recorded opposition, criticism or dispute.",
+      "color": "#c52c36"
+    }
+  },
+  "predicates": {
+    "affiliation:programming_affiliation": {
+      "label": "Programming affiliation",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person — Organization"
+      ],
+      "count": 3,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:organized_event": {
+      "label": "Organized event",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:organizer_speaker": {
+      "label": "Organizer / speaker",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person — Event"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:reported_speaker": {
+      "label": "Reported speaker",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person — Event"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:announced_speaker": {
+      "label": "Announced speaker",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person — Event"
+      ],
+      "count": 4,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "event:scheduled_panelist": {
+      "label": "Scheduled panelist",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person — Event"
+      ],
+      "count": 3,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "collaboration:declaration_author": {
+      "label": "Declaration author",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person — Publication"
+      ],
+      "count": 3,
+      "directed_count": 0,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "conflict:public_dispute": {
+      "label": "Public dispute",
+      "layer": "Conflict",
+      "observed_signatures": [
+        "Person — Person"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        -1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:ceo_co_founder": {
+      "label": "CEO / co-founder",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person — Organization"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:president": {
+      "label": "President",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person — Organization",
+        "Person → Organization"
+      ],
+      "count": 2,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:published_author": {
+      "label": "Published author",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person — Organization"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:co_authorship": {
+      "label": "Co-authorship",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person — Person",
+        "Person → Person"
+      ],
+      "count": 2,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:reported_participant": {
+      "label": "Reported participant",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person — Event",
+        "Person → Event"
+      ],
+      "count": 43,
+      "directed_count": 39,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:film_participant": {
+      "label": "Film participant",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person — Publication",
+        "Person → Publication"
+      ],
+      "count": 21,
+      "directed_count": 14,
+      "signs": [
+        0,
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:explicit_subject": {
+      "label": "Explicit subject",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Event → Concept",
+        "Publication → Concept"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:listed_speaker": {
+      "label": "Listed speaker",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 15,
+      "directed_count": 15,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "collaboration:co_author": {
+      "label": "Co-author",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 6,
+      "directed_count": 6,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:contributing_editor": {
+      "label": "Contributing editor",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:organizer": {
+      "label": "Organizer",
+      "layer": "Event",
+      "observed_signatures": [
+        "Organization → Event"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:scheduled_debater": {
+      "label": "Scheduled debater",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "event:scheduled_panel": {
+      "label": "Scheduled panel",
+      "layer": "Event",
+      "observed_signatures": [
+        "Event → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "affiliation:listed_leadership_or_faculty": {
+      "label": "Listed leadership or faculty",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:teaching_elder": {
+      "label": "Teaching elder",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:pastor": {
+      "label": "Pastor",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "collaboration:associated_signatory_author": {
+      "label": "Associated signatory / author",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "affiliation:denominational_association": {
+      "label": "Denominational association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "affiliation:church_affiliation": {
+      "label": "Church affiliation",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "collaboration:published_author": {
+      "label": "Published author",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:pastoral_role": {
+      "label": "Pastoral role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 8,
+      "directed_count": 8,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented",
+        "Provisional"
+      ]
+    },
+    "affiliation:ministry_association": {
+      "label": "Ministry association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 21,
+      "directed_count": 21,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented",
+        "Provisional"
+      ]
+    },
+    "affiliation:founder": {
+      "label": "Founder",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization",
+        "Person → Publication"
+      ],
+      "count": 13,
+      "directed_count": 13,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:fellowship_public_theology_role": {
+      "label": "Fellowship / public theology role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:associated_academy": {
+      "label": "Associated academy",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:leadership_association": {
+      "label": "Leadership association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "affiliation:ceo": {
+      "label": "CEO",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:author": {
+      "label": "Author",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:reported_community_association": {
+      "label": "Reported community association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "communication:podcast_collaborator": {
+      "label": "Podcast collaborator",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented",
+        "Provisional"
+      ]
+    },
+    "topic:historical_intellectual_association": {
+      "label": "Historical intellectual association",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Movement"
+      ],
+      "count": 7,
+      "directed_count": 7,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:historical_institutional_association": {
+      "label": "Historical institutional association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "topic:related_intellectual_theme": {
+      "label": "Related intellectual theme",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:debate_subject": {
+      "label": "Debate subject",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Event → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:related_reformational_intellectual_tradition": {
+      "label": "Related reformational intellectual tradition",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:prominent_teaching": {
+      "label": "Prominent teaching",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:research_context_association": {
+      "label": "Research-context association",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Movement"
+      ],
+      "count": 25,
+      "directed_count": 25,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual",
+        "Provisional"
+      ]
+    },
+    "topic:identified_popularizer": {
+      "label": "Identified popularizer",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:book_subject": {
+      "label": "Book subject",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Publication → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:constituent_sphere": {
+      "label": "Constituent sphere",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 7,
+      "directed_count": 7,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:leadership_or_ministry_association": {
+      "label": "Leadership or ministry association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 16,
+      "directed_count": 16,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:promotion_of_teaching": {
+      "label": "Promotion of teaching",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Event → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:listed_global_council_leader": {
+      "label": "Listed global council leader",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 89,
+      "directed_count": 89,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:network_overlap_analyzed_in_scholarship": {
+      "label": "Network overlap analyzed in scholarship",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:apostolic_network_example_in_study": {
+      "label": "Apostolic-network example in study",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Movement"
+      ],
+      "count": 9,
+      "directed_count": 9,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:faith_initiative": {
+      "label": "Faith initiative",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:leadership_or_collaboration": {
+      "label": "Leadership or collaboration",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 9,
+      "directed_count": 9,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "affiliation:former_worship_leader": {
+      "label": "Former worship leader",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:framework_in_reported_organizational_documents": {
+      "label": "Framework in reported organizational documents",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:historical_organizational_association": {
+      "label": "Historical organizational association",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Movement"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:research_theme": {
+      "label": "Research theme",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 5,
+      "directed_count": 5,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:related_advocacy_focus": {
+      "label": "Related advocacy focus",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "topic:relationship_analyzed_in_scholarship": {
+      "label": "Relationship analyzed in scholarship",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:related_political_theology": {
+      "label": "Related political theology",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "event:recorded_conference_talk": {
+      "label": "Recorded conference talk",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:listed_speaker_chair": {
+      "label": "Listed speaker / chair",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 30,
+      "directed_count": 30,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "affiliation:conference_project": {
+      "label": "Conference project",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Event → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:conference_theme": {
+      "label": "Conference theme",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Event → Concept",
+        "Event → Movement"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:chair": {
+      "label": "Chair",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:recorded_interview": {
+      "label": "Recorded interview",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 6,
+      "directed_count": 6,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:newsletter_collaborator": {
+      "label": "Newsletter collaborator",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:publication_focus": {
+      "label": "Publication focus",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Publication → Concept"
+      ],
+      "count": 5,
+      "directed_count": 5,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual",
+        "Documented"
+      ]
+    },
+    "topic:grouped_in_intellectual_commentary": {
+      "label": "Grouped in intellectual commentary",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 11,
+      "directed_count": 11,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:research_candidate_intellectual_association": {
+      "label": "Research candidate: intellectual association",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Provisional"
+      ]
+    },
+    "topic:comparative_category_in_literature": {
+      "label": "Comparative category in literature",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:adjacent_intellectual_traditions": {
+      "label": "Adjacent intellectual traditions",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:board_affiliation_reported_in_study": {
+      "label": "Board affiliation reported in study",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:leadership_reported_in_study": {
+      "label": "Leadership reported in study",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:related_transnational_advocacy_network": {
+      "label": "Related transnational advocacy network",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:advocacy_theme": {
+      "label": "Advocacy theme",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:leader": {
+      "label": "Leader",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "political:public_electoral_support": {
+      "label": "Public electoral support",
+      "layer": "Political",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:spouse": {
+      "label": "Spouse",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person — Person"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:case_of_electoral_support": {
+      "label": "Case of electoral support",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:political_mobilization_theme": {
+      "label": "Political mobilization theme",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:related_but_distinct_themes": {
+      "label": "Related but distinct themes",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:related_charismatic_practices": {
+      "label": "Related charismatic practices",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:founded": {
+      "label": "Founded",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:co_founded": {
+      "label": "Co-founded",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 5,
+      "directed_count": 5,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:pioneered_campus": {
+      "label": "Pioneered campus",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:educational_ministry_of": {
+      "label": "Educational ministry of",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:campus_of": {
+      "label": "Campus of",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:foundational_training_of": {
+      "label": "Foundational training of",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:registered_training_program": {
+      "label": "Registered training program",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:organizational_origins": {
+      "label": "Organizational origins",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:founder_as_described_by_ministry_profile": {
+      "label": "Founder as described by ministry profile",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:listed_affiliated_ministry": {
+      "label": "Listed affiliated ministry",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:ministry_leader": {
+      "label": "Ministry leader",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:founding_coalition_participant": {
+      "label": "Founding coalition participant",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization — Organization"
+      ],
+      "count": 7,
+      "directed_count": 0,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:named_founding_leader": {
+      "label": "Named founding leader",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 5,
+      "directed_count": 5,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:mission_coalition_or_historical_partnership": {
+      "label": "Mission coalition or historical partnership",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization — Organization"
+      ],
+      "count": 2,
+      "directed_count": 0,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:attributed_contributor_to_origins": {
+      "label": "Attributed contributor to origins",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:mission_or_teaching_framework": {
+      "label": "Mission or teaching framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept",
+        "Person → Concept"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:historical_and_conceptual_precursor": {
+      "label": "Historical and conceptual precursor",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:corresponding_sphere_of_society": {
+      "label": "Corresponding sphere of society",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 7,
+      "directed_count": 7,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:adopted_mission_framework": {
+      "label": "Adopted mission framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:international_director": {
+      "label": "International director",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:originated_framework": {
+      "label": "Originated framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:mission_priority": {
+      "label": "Mission priority",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:historical_project_origins": {
+      "label": "Historical project origins",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:publishes_framework": {
+      "label": "Publishes framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:mission_research_category": {
+      "label": "Mission research category",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:mission_research_focus": {
+      "label": "Mission research focus",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:classified_within_framework": {
+      "label": "Classified within framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:historical_component": {
+      "label": "Historical component",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:coordinator": {
+      "label": "Coordinator",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:leadership_involvement": {
+      "label": "Leadership involvement",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:coordinated_initiative": {
+      "label": "Coordinated initiative",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:geographic_prayer_focus": {
+      "label": "Geographic prayer focus",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Event → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:historical_ministry_affiliation": {
+      "label": "Historical ministry affiliation",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 6,
+      "directed_count": 6,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:named_initiative_leader": {
+      "label": "Named initiative leader",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 8,
+      "directed_count": 8,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:ywam_publishing_relationship": {
+      "label": "YWAM publishing relationship",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:ywam_associated_network": {
+      "label": "YWAM-associated network",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:stated_mission_priority": {
+      "label": "Stated mission priority",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:stated_societal_framework": {
+      "label": "Stated societal framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:developed_framework": {
+      "label": "Developed framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:popularized_practice": {
+      "label": "Popularized practice",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:associated_practice": {
+      "label": "Associated practice",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:theological_premise": {
+      "label": "Theological premise",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:related_teachings": {
+      "label": "Related teachings",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:associated_teaching_tradition": {
+      "label": "Associated teaching tradition",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:applied_to_mission_geography": {
+      "label": "Applied to mission geography",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:published_discussion": {
+      "label": "Published discussion",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:advocates_teaching": {
+      "label": "Advocates teaching",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:led_organization": {
+      "label": "Led organization",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:produced_video": {
+      "label": "Produced video",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:authored_book": {
+      "label": "Authored book",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:edited_volume": {
+      "label": "Edited volume",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:contributed_chapter": {
+      "label": "Contributed chapter",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:historical_coordination": {
+      "label": "Historical coordination",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:named_initiative": {
+      "label": "Named initiative",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "conflict:questioned_scriptural_basis": {
+      "label": "Questioned scriptural basis",
+      "layer": "Conflict",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        -1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:related_theological_tradition": {
+      "label": "Related theological tradition",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:executive_leadership": {
+      "label": "Executive leadership",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:editorial_team": {
+      "label": "Editorial team",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:issue_network": {
+      "label": "Issue network",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:linked_networks": {
+      "label": "Linked networks",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization — Organization"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:mission_focus": {
+      "label": "Mission focus",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:publication_topic": {
+      "label": "Publication topic",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Publication → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:discusses_geographic_framework": {
+      "label": "Discusses geographic framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Publication → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:associated_author": {
+      "label": "Associated author",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:ywam_ministry": {
+      "label": "YWAM ministry",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:offers_bam_program": {
+      "label": "Offers BAM program",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:stated_mission_focus": {
+      "label": "Stated mission focus",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:related_institutional_domain": {
+      "label": "Related institutional domain",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:related_societal_domain": {
+      "label": "Related societal domain",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:related_theme": {
+      "label": "Related theme",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Concept → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "topic:comparative_political_theology": {
+      "label": "Comparative political theology",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Movement → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "event:listed_session_chair": {
+      "label": "Listed session chair",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "collaboration:published_contributor": {
+      "label": "Published contributor",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:published_intellectual_framework": {
+      "label": "Published intellectual framework",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:scholarly_intellectual_association": {
+      "label": "Scholarly intellectual association",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Person → Concept"
+      ],
+      "count": 7,
+      "directed_count": 7,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "collaboration:book_co_author": {
+      "label": "Book co-author",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:podcast_host": {
+      "label": "Podcast host",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:podcast_network_affiliation": {
+      "label": "Podcast network affiliation",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Publication → Organization"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:former_media_affiliation": {
+      "label": "Former media affiliation",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:founding_member": {
+      "label": "Founding member",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:public_leadership_or_fellowship": {
+      "label": "Public leadership or fellowship",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 5,
+      "directed_count": 5,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:event_organizer": {
+      "label": "Event organizer",
+      "layer": "Event",
+      "observed_signatures": [
+        "Organization → Event",
+        "Publication → Event"
+      ],
+      "count": 14,
+      "directed_count": 14,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:scheduled_program_participant": {
+      "label": "Scheduled program participant",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 53,
+      "directed_count": 53,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "topic:explicit_public_subject": {
+      "label": "Explicit public subject",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Event → Concept",
+        "Organization → Concept",
+        "Person → Concept",
+        "Publication → Concept",
+        "Publication → Movement"
+      ],
+      "count": 18,
+      "directed_count": 18,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "event:scheduled_live_broadcast": {
+      "label": "Scheduled live broadcast",
+      "layer": "Event",
+      "observed_signatures": [
+        "Organization → Event",
+        "Publication → Event"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "communication:recorded_dialogue": {
+      "label": "Recorded dialogue",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:recorded_guest_appearance": {
+      "label": "Recorded guest appearance",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization",
+        "Person → Publication"
+      ],
+      "count": 13,
+      "directed_count": 13,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:listed_organizational_association": {
+      "label": "Listed organizational association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 15,
+      "directed_count": 15,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:named_declaration_signatory": {
+      "label": "Named declaration signatory",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 16,
+      "directed_count": 16,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:guest_author": {
+      "label": "Guest author",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:credited_book_contributor": {
+      "label": "Credited book contributor",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:published_work": {
+      "label": "Published work",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Organization → Publication"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:catalogued_author": {
+      "label": "Catalogued author",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 5,
+      "directed_count": 5,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:published_theological_exchange": {
+      "label": "Published theological exchange",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "conflict:documented_doctrinal_disagreement": {
+      "label": "Documented doctrinal disagreement",
+      "layer": "Conflict",
+      "observed_signatures": [
+        "Person — Person"
+      ],
+      "count": 1,
+      "directed_count": 0,
+      "signs": [
+        -1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:podcast_cohosting": {
+      "label": "Podcast cohosting",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:recorded_event_participant": {
+      "label": "Recorded event participant",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 30,
+      "directed_count": 30,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:leadership_role": {
+      "label": "Leadership role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:authorship": {
+      "label": "Authorship",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:program_distribution": {
+      "label": "Program distribution",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Organization → Publication",
+        "Publication → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:founder_executive_role": {
+      "label": "Founder / executive role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 12,
+      "directed_count": 12,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:executive_role": {
+      "label": "Executive role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 8,
+      "directed_count": 8,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:editorial_role": {
+      "label": "Editorial role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization",
+        "Person → Publication"
+      ],
+      "count": 5,
+      "directed_count": 5,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:recorded_editorial_role": {
+      "label": "Recorded editorial role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:institutional_unit": {
+      "label": "Institutional unit",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:published_contributor": {
+      "label": "Published contributor",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization",
+        "Person → Publication"
+      ],
+      "count": 10,
+      "directed_count": 10,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:former_organizational_role": {
+      "label": "Former organizational role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "conflict:public_doctrinal_criticism": {
+      "label": "Public doctrinal criticism",
+      "layer": "Conflict",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        -1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:confirmed_program_participant": {
+      "label": "Confirmed program participant",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 11,
+      "directed_count": 11,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "event:scheduled_invocation": {
+      "label": "Scheduled invocation",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "affiliation:fellow_trustee": {
+      "label": "Fellow / trustee",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:former_fellowship": {
+      "label": "Former fellowship",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:named_statement_drafter": {
+      "label": "Named statement drafter",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:statement_commission": {
+      "label": "Statement commission",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:credited_discussion_participant": {
+      "label": "Credited discussion participant",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 4,
+      "directed_count": 4,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:credited_dossier_contribution": {
+      "label": "Credited dossier contribution",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:former_editorial_role": {
+      "label": "Former editorial role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:scheduled_faculty_speaker": {
+      "label": "Scheduled faculty speaker",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "collaboration:documented_legal_representation": {
+      "label": "Documented legal representation",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:fellowship": {
+      "label": "Fellowship",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:faculty_role": {
+      "label": "Faculty role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 8,
+      "directed_count": 8,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:institutional_program": {
+      "label": "Institutional program",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:credited_publication_contributor": {
+      "label": "Credited publication contributor",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:recorded_executive_role": {
+      "label": "Recorded executive role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:named_alliance_participant": {
+      "label": "Named alliance participant",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 11,
+      "directed_count": 11,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:named_alliance_network": {
+      "label": "Named alliance network",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization → Organization"
+      ],
+      "count": 6,
+      "directed_count": 6,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:recorded_ministry_leadership": {
+      "label": "Recorded ministry leadership",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 7,
+      "directed_count": 7,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:documented_leadership_appointment": {
+      "label": "Documented leadership appointment",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:explicit_curriculum_topic": {
+      "label": "Explicit curriculum topic",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:founding_pastor": {
+      "label": "Founding pastor",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:reported_formative_counsel": {
+      "label": "Reported formative counsel",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:board_role": {
+      "label": "Board role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:recorded_joint_session": {
+      "label": "Recorded joint session",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:founding_leadership": {
+      "label": "Founding leadership",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:named_movement_pioneer": {
+      "label": "Named movement pioneer",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Event",
+        "Person → Movement"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:project_origin": {
+      "label": "Project origin",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Event → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:movement_gathering": {
+      "label": "Movement gathering",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Organization → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:program_host": {
+      "label": "Program host",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:regular_program_contributor": {
+      "label": "Regular program contributor",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:reported_prayer_coalition_participation": {
+      "label": "Reported prayer-coalition participation",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 7,
+      "directed_count": 7,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:reported_event_leader": {
+      "label": "Reported event leader",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "political:reported_electoral_support": {
+      "label": "Reported electoral support",
+      "layer": "Political",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:reported_tour_participant": {
+      "label": "Reported tour participant",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:reported_tour_founder": {
+      "label": "Reported tour founder",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:named_gathering_participant": {
+      "label": "Named gathering participant",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "political:reported_spiritual_advisory_role": {
+      "label": "Reported spiritual advisory role",
+      "layer": "Political",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:reported_denominational_membership": {
+      "label": "Reported denominational membership",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:government_appointment": {
+      "label": "Government appointment",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:named_media_contributor": {
+      "label": "Named media contributor",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:listed_board_member": {
+      "label": "Listed board member",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:named_pastoral_association": {
+      "label": "Named pastoral association",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:scheduled_guest_minister": {
+      "label": "Scheduled guest minister",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "communication:recorded_guest_sermon": {
+      "label": "Recorded guest sermon",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "conflict:public_event_dispute": {
+      "label": "Public event dispute",
+      "layer": "Conflict",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        -1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:published_author": {
+      "label": "Published author",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:recorded_strategic_initiatives_role": {
+      "label": "Recorded strategic-initiatives role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:recorded_mission_service": {
+      "label": "Recorded mission service",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:network_catalyst": {
+      "label": "Network catalyst",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Movement"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:named_joint_network_leadership": {
+      "label": "Named joint network leadership",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:quoted_contribution": {
+      "label": "Quoted contribution",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Publication"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:listed_program_partner": {
+      "label": "Listed program partner",
+      "layer": "Event",
+      "observed_signatures": [
+        "Organization → Event"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "affiliation:pastoral_writing_role": {
+      "label": "Pastoral writing role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:reported_pastoral_role": {
+      "label": "Reported pastoral role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "communication:recorded_platform_appearance": {
+      "label": "Recorded platform appearance",
+      "layer": "Communication",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 2,
+      "directed_count": 2,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:scheduled_hosting_venue": {
+      "label": "Scheduled hosting venue",
+      "layer": "Event",
+      "observed_signatures": [
+        "Organization → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Announced"
+      ]
+    },
+    "event:reported_organizational_presence": {
+      "label": "Reported organizational presence",
+      "layer": "Event",
+      "observed_signatures": [
+        "Organization → Event"
+      ],
+      "count": 3,
+      "directed_count": 3,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "event:reported_event_participant": {
+      "label": "Reported event participant",
+      "layer": "Event",
+      "observed_signatures": [
+        "Person → Event"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:former_executive_role": {
+      "label": "Former executive role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "topic:explicit_public_advocacy_subject": {
+      "label": "Explicit public advocacy subject",
+      "layer": "Topic",
+      "observed_signatures": [
+        "Organization → Concept"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Contextual"
+      ]
+    },
+    "affiliation:historical_founder": {
+      "label": "Historical founder",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Organization"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "conflict:public_institutional_repudiation": {
+      "label": "Public institutional repudiation",
+      "layer": "Conflict",
+      "observed_signatures": [
+        "Organization → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        -1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "affiliation:named_apostolic_team_role": {
+      "label": "Named apostolic team role",
+      "layer": "Affiliation",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        0
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    },
+    "collaboration:reported_commissioned_writing": {
+      "label": "Reported commissioned writing",
+      "layer": "Collaboration",
+      "observed_signatures": [
+        "Person → Person"
+      ],
+      "count": 1,
+      "directed_count": 1,
+      "signs": [
+        1
+      ],
+      "statuses": [
+        "Documented"
+      ]
+    }
+  },
+  "edge_properties": {
+    "id": "Unique edge identifier",
+    "source": "Source entity ID",
+    "target": "Target entity ID",
+    "predicate_id": "Stable identifier in ontology.predicates",
+    "layer": "Relationship family",
+    "relation": "Original specific relationship label",
+    "directed": "Whether direction is asserted by the relationship record",
+    "sign": "−1 opposition; +1 cooperation; 0 neutral/unspecified",
+    "status": "Documented, Announced, Contextual or Provisional",
+    "description": "Evidence summary",
+    "sources": "Source identifiers referencing the source registry",
+    "weight_class": "Relationship-type evidence tier, editable analytic importance; not measured tie strength",
+    "evidence_basis": "Classification of supporting evidence where separately coded; null means not separately coded. Distinct from measured tie strength."
+  },
+  "evidence_status": {
+    "Documented": "Public source is cited as direct support for the specific record; independent audit coverage varies and should not be assumed. Does not establish endorsement of associates.",
+    "Announced": "Listed or scheduled; attendance not necessarily verified",
+    "Contextual": "Thematic or intellectual association; not necessarily an interpersonal tie",
+    "Provisional": "Research lead requiring verification"
+  },
+  "node_attributes": {
+    "entity_type": "Observed entity class",
+    "research_milieu": "Curated research stratum, not a political or religious identity",
+    "public_activity_region": "Selectively coded public activity geography; not nationality",
+    "public_role": "Selectively coded public work role",
+    "topic_profile": "Concepts linked by documented or contextual topic records; not inferred beliefs",
+    "theological_discourse": "Selected public theological-discourse categories, not private faith or universal doctrine; source-coded, incomplete."
+  }
+}
